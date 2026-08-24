@@ -16,6 +16,20 @@ The carrier-review process ultimately pushed Makeratory toward a more robust sys
 
 Lesson: if compliance is going to be annoying, at least make the architecture better because of it.
 
+### The Saperly Campaign
+
+After multiple rejections, Makeratory changed the opt-in flow to address the exact issue cited by the reviewer. The campaign was then rejected again for essentially the same reason: either the mobile-number field or SMS consent had to be optional.
+
+That led to the opening salvo of the First Battle of Saperly:
+
+> Please explain how texting works without a phone number.
+
+Makeratory's position remained intentionally simple: SMS is an optional feature. A user does not need a phone number to create an account, purchase a subscription, or use Makeratory. A phone number is only needed when the user voluntarily chooses to enable SMS messaging.
+
+Rather than collect phone numbers elsewhere solely to satisfy the appearance of an optional enrollment form, the decision was to keep the system honest and robust. Makeratory would not arbitrarily collect data it did not otherwise need just to make a compliance workflow look different.
+
+The first support message was sent requesting a manual review and asking that all remaining deficiencies be identified at once rather than discovered through repeated paid resubmissions.
+
 ## The Gemini Incident
 
 Google Ads AI decided Meshy was a meaningful competitor to Makeratory.

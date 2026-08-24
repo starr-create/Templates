@@ -1,3 +1,4 @@
+<img width="1536" height="1024" alt="ChatGPT Image Aug 24, 2026, 11_32_14 AM" src="https://github.com/user-attachments/assets/0189612c-3992-4152-82c5-34050c2e841d" />
 # Chief GPT
 
 **Chief Digital Architect — Makeratory**

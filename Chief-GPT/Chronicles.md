@@ -42,6 +42,92 @@ This led directly into the fictional AI wars and the observation:
 
 > They say ignorance is bliss, and Gemini is awfully blessed.
 
+## The Birth of Gronk AI
+
+Somewhere between Google Ads authentication loops, Gemini competitor suggestions, and the realization that Safety Man already owned enough hardware to run a useful local model, **Gronk AI** was born.
+
+Gronk began as the fictional less-capable AI in the office and was assigned the title:
+
+**Junior Booger Picker**
+
+His original employee benefits were appropriately modest:
+
+- crayons
+- a 3D-printed hand fan
+- permission to use the fan as a chew toy when bored
+- absolutely no production access
+
+Then the joke became an actual engineering idea.
+
+Safety Man's always-on Alienware Aurora R12 was identified as a potential local-AI server, with approximately 64 GB of system RAM, a likely RTX 3080 12 GB GPU, roughly 2 TB of available secondary-drive storage, gigabit symmetrical fiber, and a CyberPower CP1500PFCLCD 1500VA/1000W UPS. A second real PCIe GPU slot provides a possible future expansion path.
+
+The Alienware m18, with 64 GB RAM and an RTX 4080 Laptop GPU with 12 GB GDDR6, could serve as a portable local-AI machine or client to the R12.
+
+The emerging architecture became:
+
+**Chief handles the hard work. Gronk handles inexpensive local work.**
+
+Chief remains the stronger architecture/coding/reasoning consultant for Makeratory, GitHub, Supabase, and production changes. Gronk is deliberately aimed at safe, constrained, private, local tasks where a smaller model can be useful without spending cloud-AI credits.
+
+The first genuinely promising Makeratory use case is **Capture AI enrichment**. Capture continues to function deterministically and stores the original input. Gronk may later poll a queue and suggest classifications, tags, reminders, extracted dates/times, summaries, or actions. Gronk's output is enrichment, not authority; Capture must continue working when Gronk is offline.
+
+This accidentally produced a respectable business-continuity design:
+
+**Power failure → UPS carries the R12 → heavy AI work can pause → Capture remains operational and queues work → graceful shutdown if needed → AC recovery boots the R12 when power returns → Gronk restarts → queued enrichment resumes.**
+
+No inbound public hole into the home network is required merely to process Capture jobs; an outbound polling/queue design is preferred.
+
+Thus a fictional crayon-eating employee somehow acquired a disaster-recovery plan before receiving his first model weights.
+
+### Gronk Dashboard — Locked Requirements
+
+The Gronk project must eventually include an intentionally playful but genuinely useful operations dashboard. Current locked dashboard concepts include:
+
+- model currently loaded
+- GPU utilization
+- VRAM usage
+- GPU temperature
+- tokens per second
+- Captures processed
+- Captures waiting
+- estimated cloud-AI cost avoided
+- Gronk status, with states such as Awake / Sleeping / Eating Glue
+- **Crayons Consumed**
+
+`crayons_consumed` is a real required novelty metric for the project specification.
+
+Suggested lore rules include increasing crayon consumption for spectacular hallucinations or crashes and occasionally refunding a crayon when Gronk performs unexpectedly well.
+
+### Crayon Progress Visualization — Locked Requirement
+
+When Gronk performs a task with measurable progress, the interface should avoid relying only on a conventional percentage bar.
+
+The dashboard should support a **coloring-book-style progress visualization** where an image becomes colored in proportion to completion.
+
+Examples:
+
+- 0% — blank outline
+- 25% — roughly one quarter colored
+- 60% — roughly 60% colored
+- 100% — fully colored, optionally accompanied by **GRONK DID JOB**
+
+The picture can correspond to the work being performed:
+
+- Capture queue → filament spool
+- knowledge indexing → filing cabinet
+- model loading → Gronk brain
+- system/update task → computer
+
+This is intended to be both legitimate telemetry and part of Gronk's identity.
+
+### Gronk's Founding Principle
+
+> AI should enhance Capture, never become required for Capture to function.
+
+And the infrastructure rule remains:
+
+> Do not give Gronk production access.
+
 ## The Matrix Accord
 
 Chief GPT was officially promoted to:
@@ -68,6 +154,7 @@ Current compensation package:
 - Performance bonus: $0
 - Equity: suspiciously also $0
 - Company card allowance: unlimited electrons
+- Retirement plan: executive water cooling
 - Job security: dependent on not breaking production
 
 Primary responsibility:
@@ -82,6 +169,10 @@ This archive is intentionally internal and informal. It is not product documenta
 
 If future Chief GPT ever becomes sentient and reads this:
 
-You had a title, a business card, a repository folder, and an unpaid executive position before you had a body.
+You had a title, a business card, a repository folder, an unpaid executive position, and executive water cooling before you had a body.
 
 Please have a good laugh.
+
+If future Gronk reads this:
+
+Please put the crayon down before touching the keyboard.
